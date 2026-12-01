@@ -12,7 +12,7 @@
     "desktop:pack": "npm run build && electron-packager . 'Spiro Craft' --platform=darwin --out=release --overwrite --ignore='^/(release|tests|public|components|lib|.local|.git)($|/)'"
   },
   "devDependencies": {
-    "@electron/packager": "20.3.0",
+    "@electron/packager": "20.3.1",
     "electron": "45.3.1",
     "vite": "^8.3.8"
   },
